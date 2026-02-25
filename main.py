@@ -13,4 +13,4 @@ quantity =  int(input("How many would you like?: "))
 total = price * quantity
 
 print(f"You have bought {quantity} x {item_name}")
-print(f"Your total is {total}")
+print(f"Your  is {total}")

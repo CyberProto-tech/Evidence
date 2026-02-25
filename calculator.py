@@ -76,7 +76,7 @@ def button_clicked(value):
           
           if A is not None and operator is not None:
              B = label["text"]
-             numA = float(A)
+             numA = float(A) 
              numB = float(B)
 
              if operator == "÷":
