@@ -23,4 +23,4 @@ else:
 
 # Round result to 3 significant figures (standard rounding)
 formatted = f"{result:.3g}"
-print(f"The is: {formatted}")
+print(f"The result is: {formatted}")
